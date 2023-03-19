@@ -1,6 +1,6 @@
   * [test](./test)
   <details open>
-  <summary>* [Lore](./Lore) </summary>
+  <summary>* [Lore](./Lore) </summary> 
     * [lore page 1](./lore-page-1)
     * [lore page 2](./lore-page-2)
   </details>
