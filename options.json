@@ -2,18 +2,18 @@
   "menu": {
     "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
     "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
-    "category-1": "./{{{subitems}}}\n"
+    "category-1": "{{{subitems}}}\n"
   },
   "rules": {
     "exclude": [],
     "order": [
       "test.md",
-      "Lore_.md",
-      "Lore_lore-page-1.md",
-      "Lore_lore-page-2.md"
+      "Lore ~ lore-page-1.md",
+      "Lore ~ lore-page-2.md",
+      "Lore_.md"
     ]
   },
-  "separator": "_",
+  "separator": "~",
   "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
