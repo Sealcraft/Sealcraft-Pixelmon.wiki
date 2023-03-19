@@ -8,7 +8,6 @@
     "exclude": [],
     "order": [
       "test.md",
-      "Lore.md",
       "lore-page-1.md",
       "lore-page-2.md"
     ]
