@@ -1,4 +1,5 @@
   * [Homepage](./homepage)
+  * [Notes](./notes)
   * Shield
     * [The World](./shield-world)
     * [The People](./shield-people)
