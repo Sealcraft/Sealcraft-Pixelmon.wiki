@@ -25,9 +25,12 @@
     * [Library](./library)
     * [Safari](./safari)
   * Important Characters
-    * [Team Progress(./team-progress)
-    * [Team Primal(./team-primal)
-    * [Team Progress(./team-progress)
+    * [Ace(./ace)
+    * [Gen(./gen)
+    * [Fluke(./fluke)
+    * [Ace(./ace)
+    * [Gen(./gen)
+    * [Fluke(./fluke)
   * Notable Organisations
     * [Team Progress(./team-progress)
     * [Team Primal(./team-primal)
