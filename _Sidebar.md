@@ -1,6 +1,24 @@
-  * [test](./test)
-  * Lore
-    * [lore page 1](./lore-page-1)
-    * [lore page 2](./lore-page-2)
-  * [Lore](./Lore)
+  * [Homepage](./homepage)
+  * Shield
+    * [The World](./shield-world)
+    * [The People](./shield-people)
+  * Sword
+    * [The World](./sword-world)
+    * [The People](./sword-people)
+  * Bismuth
+    * [The World](./bismuth-world)
+    * [The People](./bismuth-people)
+  * B2smuth
+    * [The World](./b2smuth-world)
+    * [The People](./b2smuth-people)
+  * Pyrite
+    * [The World](./pyrite-world)
+    * [The People](./pyrite-people)
+  * Agate
+    * [The World](./agate-world)
+    * [The People](./agate-people)
+  * Azurite
+    * [The World](./azurite-world)
+    * [The People](./azurite-people)
+
 
