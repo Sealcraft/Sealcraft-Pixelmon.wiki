@@ -21,5 +21,14 @@
   * Azurite
     * [The World](./azurite-world)
     * [The People](./azurite-people)
-
-
+  * Notable Locations
+    * [Library](./library)
+    * [Safari](./safari)
+  * Important Characters
+    * [Team Progress(./team-progress)
+    * [Team Primal(./team-primal)
+    * [Team Progress(./team-progress)
+  * Notable Organisations
+    * [Team Progress(./team-progress)
+    * [Team Primal(./team-primal)
+    * [Team Progress(./team-progress)
