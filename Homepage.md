@@ -4,6 +4,7 @@ If you've ever found yourself confused by or curious about anything found in the
 
 
 Shield
+
 Only retroactively named such, Shield was Sealcraft's very first Pixelmon server. As such, many iconic features, such as extensive lore and various organizations, are notably absent. It did however supply a lobby during restarts, in which players could participate in an elytra minigame or simply explore the rather impressive landscape.
 
 Sword
