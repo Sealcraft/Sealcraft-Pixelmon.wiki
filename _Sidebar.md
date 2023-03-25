@@ -34,4 +34,4 @@
   * Notable Organisations
     * [Team Progress](./team-progress)
     * [Team Primal](./team-primal)
-    * [Team Progress](./team-progress)
+    * [Team Void](./team-void)
