@@ -2,7 +2,7 @@ Pokédex (a) - _These bulky Arcanine use their strong bodies and protective move
 
 Pokédex (b) - _While their "eyes" seem to be covered by large icy crystals, akin to the ones that adorn its chest, these crystals actually serve to refract and process incoming light, and allow Alcharian Arcanine to see in a broader light spectrum than most pokémon and humans._
 
-Alcharian Arcanine is an Ice/Fire regional form of Arcanine that evolves from Alcharian Growlithe when it interacts with a fire stone at any level.
+Alcharian Arcanine is an Ice/Fire regional form of Arcanine that evolves from Alcharian Growlithe when it interacts with a fire stone at any level. It cannot be found in the wild, only its pre-evolution can be.
 <img width="1095" alt="Arcanine BST - alcharian varied" src="https://github.com/Sealcraft/Sealcraft-Pixelmon/assets/71742088/923bbd89-9e9d-4ecd-8735-19fd383774f7">
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
