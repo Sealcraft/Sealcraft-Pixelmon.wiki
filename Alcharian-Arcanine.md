@@ -783,7 +783,6 @@ Abilities
 
 Moves – Learnset by level
 --
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -1474,10 +1473,10 @@ href="file:////Users/willerlenwein/Library/Group%20Containers/UBF8T346G9.Office/
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:EN-US;}
 @page WordSection1
-	{size:595.3pt 841.9pt;
+	{size:612.0pt 792.0pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
-	mso-header-margin:35.4pt;
-	mso-footer-margin:35.4pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -1539,8 +1538,8 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-
 Level | Move learnt
+-- | --
 Level 0 | Powder Snow
 ~ | Frost Breath
 Level 5 | Fire Spin
@@ -1566,8 +1565,6 @@ Level 85 | Ice Burn
 Level 95 | Blue Embers (sign.)
 
 
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 <!--EndFragment-->
 </body>
