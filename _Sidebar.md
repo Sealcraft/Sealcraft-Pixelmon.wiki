@@ -2,7 +2,7 @@
   * [Notes](./notes)
   * Custom Pokemon Forms
     * [Alcharian Forms](./Alcharian-Forms)
-      * [Alcharian Growlithe] (./Alcharian-Growlithe)
+      * [Alcharian Growlithe](./Alcharian-Growlithe)
   * Shield
     * [The World](./shield-world)
     * [The People](./shield-people)
