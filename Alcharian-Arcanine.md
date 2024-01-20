@@ -777,7 +777,7 @@ Speed | 90
 </html>
 
 Abilities
-- Intimidate
+- Slush Rush
 - Ice Body
 - Flame Body (HA)
 
