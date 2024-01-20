@@ -760,7 +760,7 @@ table.MsoTableGrid
 <!--StartFragment-->
 
 
-Base Total | 370
+Base Total | 565
 -- | --
 HP | 95
 Attack | 85
