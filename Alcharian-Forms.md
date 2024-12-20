@@ -4,6 +4,6 @@ As of this page's 20th of Jan update, there are 5 alcharian forms from 2 seperat
 - Alcharian shinx
 - Alcharian luxio
 - Alcharian luxray
-- Alcharian growlithe
+- [Alcharian Growlithe](https://github.com/Sealcraft/Sealcraft-Pixelmon/wiki/Alcharian-Growlithe)
 - [Alcharian Arcanine](https://github.com/Sealcraft/Sealcraft-Pixelmon/wiki/Alcharian-Arcanine)
 * hyperlinks to be added with the completion of each page
