@@ -75,3 +75,6 @@ Speed | 120
 </body>
 
 </html>
+
+Abilities
+* Misty Surge
