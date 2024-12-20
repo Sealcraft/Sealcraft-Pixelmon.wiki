@@ -3,7 +3,7 @@
   * Custom Pokemon Forms
     * [Alcharian Forms](./Alcharian-Forms)
       * [Alcharian Growlithe](./Alcharian-Growlithe)
-    * [Winter Forms] (./Winter-Event-Forms)
+    * [Winter Forms](https://github.com/Sealcraft/Sealcraft-Pixelmon/wiki/Winter-Event-Forms)
   * Shield
     * [The World](./shield-world)
     * [The People](./shield-people)
