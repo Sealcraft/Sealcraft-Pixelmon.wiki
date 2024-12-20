@@ -1,1 +1,1 @@
-Page created by MysticM on 20/10/24 (December 20th)
+Wiki last edited on 20th of December 2024 by MysticM
