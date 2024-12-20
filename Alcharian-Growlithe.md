@@ -1561,4 +1561,4 @@ Level 47 | Flare Blitz
 Official Art Gallery
 --
 ![Untitled_Artwork 49](https://github.com/Sealcraft/Sealcraft-Pixelmon/assets/71742088/89e8d459-a8c8-4e95-b5a1-039237e7627c)
-Official artwork for Alcharian Growlithe & Arcanine by MysticM
+Official concept artwork for Alcharian Growlithe & Arcanine by MysticM
