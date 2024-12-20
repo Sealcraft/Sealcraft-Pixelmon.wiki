@@ -2,8 +2,8 @@ Contains both custom forms (not palettes; forms have type, stat, move and abilit
 
 ## 2023 Winter Event additions
 * Corrupted Jirachi
-* Shining Jirachi
-* Festive Jirachi (unobtainable, identical to shining)
+* Festive Jirachi
+* Shining Jirachi (unobtainable, identical to Festive)
 
 
 ## 2024 Wintet additions
