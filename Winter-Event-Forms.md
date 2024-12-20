@@ -1,8 +1,8 @@
 Contains both custom forms (not palettes; forms have type, stat, move and ability changes) from the '2023 Winter Event' and '2024 Winter Event'.
 
 ## 2023 Winter Event additions
-* Corrupted Jirachi
-* Festive Jirachi
+* [Corrupted Jirachi](https://github.com/Sealcraft/Sealcraft-Pixelmon/wiki/Corrupted-Jirachi)
+* [Festive Jirachi](https://github.com/Sealcraft/Sealcraft-Pixelmon/wiki/Festive-Jirachi)
 * Shining Jirachi (unobtainable, identical to Festive)
 
 
