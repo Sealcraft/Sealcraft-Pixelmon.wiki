@@ -79,7 +79,10 @@ Speed | 60
 </html>
 
 
+Abilities
+* Defiant
 
+## Moves - Learnset by level
 
 
 
