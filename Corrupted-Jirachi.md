@@ -165,6 +165,10 @@ Level 98 | Doom Desire
 </html>
 
 
+## Official Art Gallery
+
+<img width="1327" alt="corrupted jirachi in-game render" src="https://github.com/user-attachments/assets/157f8148-81a6-4d24-af03-972fa5269c58" />
+Corrupted Jirachi, as it appears in-game
 
 
 
