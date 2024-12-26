@@ -8,7 +8,10 @@ Contains both custom forms (not palettes; forms have type, stat, move and abilit
 
 ## 2024 Winter additions
 ### Glacial forms
-Each Glacial pokémon shares one of its original types, and adopts either ice or normal as a second typing, making all 6 dual-ice types.
+Each Glacial pokémon shares one of its original types, and adopts either ice or normal as a second typing, making all 6 dual-ice types. They generally have slightly better stats, typically with higher special attack.
 * Glacial Entei
 * Glacial Cryogonal
 * Glacial Incineroar
+* Glacial Centiscortch
+* Glacial Volcarona
+* Glacial Chi-yu
